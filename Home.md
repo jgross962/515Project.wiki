@@ -8,8 +8,9 @@ This is what we've done:
 Problems: None so far.
 
 What we need to do: 
-We are working on a Bayesian Logistic Regression now. In this model, we will still try to regress on the stock performance (whether a stock outperformed the market), but now we will use the ratings to determine parameters for a Gaussian Prior. We will assume that the ratings denote the prior mean.
 
-We will also derive a few posterior and respective predictive distributions, using a few different logical models. For example, we will try to implement a Bernoulli/binomial model with a Gaussian prior on the probability parameter. 
+1. We are working on a Bayesian Logistic Regression now. In this model, we will still try to regress on the stock performance (whether a stock outperformed the market), but now we will use the ratings to determine parameters for a Gaussian Prior. We will assume that the ratings denote the prior mean.
 
-We will possibly explore adding other features into our regression models. 
+2. We will also derive a few posterior and respective predictive distributions, using a few different logical models. For example, we will try to implement a Bernoulli/binomial model with a Gaussian prior on the probability parameter. 
+
+3. (Time Dependent) We will possibly explore adding other features into our regression models. 
